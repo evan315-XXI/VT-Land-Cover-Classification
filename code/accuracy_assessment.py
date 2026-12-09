@@ -1,4 +1,3 @@
-"""Recalculate metrics from ArcGIS confusion matrices; rows predicted, columns reference."""
 import numpy as np
 import pandas as pd
 import matplotlib
