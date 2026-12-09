@@ -39,7 +39,7 @@ Source imagery and derived maps should only be redistributed when permitted by t
 
 Due to the large file sizes of the original aerial imagery, full-resolution TIFF files are hosted externally rather than directly within this repository.
 
-**Dataset download:** [Insert Google Drive link here]
+**Dataset download:** (https://drive.google.com/file/d/1A8BeSfQzczHiwKWv6KSr7R0HxZfUuMHr/view?usp=drive_link)
 
 To reproduce the grayscale preprocessing procedure, download the original 2023 RGB imagery, place it in the root directory of this repository, and execute:
 
