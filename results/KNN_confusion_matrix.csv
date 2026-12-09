@@ -1,0 +1,6 @@
+Predicted / Reference,Buildings,Roads/Sidewalks,Grass,Forestry,Water
+Buildings,3,4,5,1,0
+Roads/Sidewalks,3,12,3,0,0
+Grass,0,3,30,0,0
+Forestry,1,2,11,14,0
+Water,0,0,4,0,1
