@@ -152,4 +152,14 @@ Future work could investigate a hybrid classifier combining spectral information
 
 ## Data Availability
 
-Visualization exports and classification outputs are included in the repository. Full-resolution source GeoTIFFs are not included because of their size. Access to the original rasters and ArcGIS training data is needed to repeat the complete classification workflow. Third-party imagery remains subject to its applicable data-use and redistribution terms.
+Due to GitHub's file size limitations, the original full-resolution aerial imagery is hosted externally on Google Drive. Reduced-resolution imagery and classification outputs are available in the `results/` directory of this repository.
+
+**Original dataset:** [Download aerial imagery from Google Drive](https://drive.google.com/file/d/1A8BeSfQzczHiwKWv6KSr7R0HxZfUuMHr/view?usp=drive_link)
+
+To reproduce the grayscale preprocessing procedure, download the original 2023 RGB imagery, place it in the root directory of this repository as `2023.tif`, and execute:
+
+```bash
+python code/grayscale_conversion.py 2023.tif 2023_gray.tif
+```
+
+The grayscale conversion preserves the original spatial resolution and geographic referencing information.
