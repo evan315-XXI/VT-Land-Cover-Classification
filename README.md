@@ -34,3 +34,17 @@ SVM achieved the highest measured accuracy. Historical transfer showed poor visu
 The original supervised experiments were performed through ArcGIS Pro's graphical tools, not a custom Python implementation. These documents describe the workflow and reported results; exact original hyperparameters and training pixel counts are not available. A separate accuracy-analysis script can reproduce metrics from the recorded confusion matrices. The proposed hybrid is not implemented in this project.
 
 Source imagery and derived maps should only be redistributed when permitted by their applicable data terms. The repository documentation does not grant rights to third-party imagery.
+
+## Dataset Availability
+
+Due to the large file sizes of the original aerial imagery, full-resolution TIFF files are hosted externally rather than directly within this repository.
+
+**Dataset download:** [Insert Google Drive link here]
+
+To reproduce the grayscale preprocessing procedure, download the original 2023 RGB imagery, place it in the root directory of this repository, and execute:
+
+```bash
+python code/grayscale_conversion.py 2023.tif 2023_gray.tif
+```
+
+The original spatial resolution and geographic information are retained during grayscale conversion.
